@@ -1,0 +1,11 @@
+Build status (container environment)
+====================================
+
+- C++17 source syntax check: PASSED using a declaration-only raylib API stub.
+- Uploaded GLB: inspected; 33 mesh geometries, bounds approx. 3.45 x 4.71 x 20.01.
+- CMake configuration: cannot complete because raylib 5.0+ is not installed.
+- Windows EXE: not produced; no MinGW cross-compiler or Windows toolchain is installed.
+- Runtime/rendering/FPS check: not performed; no raylib runtime/window build is available here.
+
+The project contains a CMake build, vcpkg manifest, Windows batch build script,
+Linux build script, assets, and shader. Build with raylib 5.0+ installed.

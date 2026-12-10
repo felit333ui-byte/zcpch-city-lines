@@ -1,0 +1,11 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Error at CMakeLists.txt:10 (message):
+  raylib 5.0+ was not found.  Install raylib and rerun CMake.
+
+
+-- Configuring incomplete, errors occurred!
